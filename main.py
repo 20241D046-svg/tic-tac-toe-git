@@ -63,3 +63,5 @@ if __name__ == "__main__":
     root = tk.Tk() # Se corrigió tk.Window() por tk.Tk()
     juego = TicTacToe(root)
     root.mainloop()
+    
+    
